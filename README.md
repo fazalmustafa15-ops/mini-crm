@@ -234,7 +234,7 @@ http://localhost:5173
 
 Frontend:
 
-https://YOUR_FRONTEND_URL.vercel.app
+https://mini-crm-seven-iota.vercel.app/login
 
 Backend:
 
