@@ -256,7 +256,7 @@ https://YOUR_BACKEND_URL.onrender.com
 
 ## Author
 
-Shaik Fazal Mustafa
+Mahammad Fazal Mustafa
 
 Full Stack Developer
 
